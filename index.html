@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luis Enrique Ramírez Felipe | Portafolio de Evidencias</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">&lt;EnriqueDev /&gt;</a>
+      <nav class="nav-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#stack">Tecnologías</a>
+        <a href="#estudios">Estudios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button id="theme-toggle" class="btn-icon" aria-label="Cambiar tema">🌓</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Sección Hero / Datos Personales -->
+    <section id="inicio" class="hero">
+      <div class="hero-text">
+        <span class="badge">Disponible para oportunidades TI</span>
+        <h1>Luis Enrique Ramírez Felipe</h1>
+        <h2>Ingeniero en Desarrollo y Gestión de Software | Full-Stack &amp; Mobile</h2>
+        <p class="bio">
+          Desarrollador de software enfocado en construir aplicaciones web progresivas (PWA),
+          soluciones móviles multiplataforma y arquitecturas escalables bajo principios de código limpio.
+          Experiencia en desarrollo full-stack, pasarelas de pago y sistemas corporativos.
+        </p>
+
+        <ul class="personal-info">
+          <li><strong>Ubicación:</strong> Nicolás Romero, Estado de México, México</li>
+          <li><strong>Edad:</strong> 23 años</li>
+          <li><strong>Idiomas:</strong> Español (Nativo) · Inglés B1 (EF SET 83/100)</li>
+        </ul>
+
+        <div class="hero-actions">
+          <a href="CV_Enrique_Ramirez.pdf" download class="btn btn-primary">Descargar CV (PDF)</a>
+          <a href="https://github.com/Enrique-1234" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+          <a href="#contacto" class="btn btn-secondary">Contactar</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="perfil.jpg" alt="Fotografía de Luis Enrique Ramírez Felipe" />
+      </div>
+    </section>
+
+    <!-- Sección Proyectos (Mínimo 3 con enlaces) -->
+    <section id="proyectos" class="section">
+      <h3 class="section-title">Proyectos Destacados</h3>
+      <div class="projects-grid">
+        <!-- Proyecto 1 -->
+        <article class="card project-card">
+          <div class="project-header">
+            <h4>AlPunto — Plataforma PWA Local</h4>
+            <span class="tag">Web / PWA</span>
+          </div>
+          <p>
+            Aplicación web progresiva para descubrir, reservar y gestionar comercios y eventos temáticos en Nicolás Romero.
+            Incluye paneles por rol (Superadmin, Negocio y Usuario), editor interactivo de mesas y cobros con Mercado Pago.
+          </p>
+          <div class="tech-pills">
+            <span>React</span>
+            <span>Vite</span>
+            <span>styled-components</span>
+            <span>GSAP</span>
+            <span>Supabase</span>
+            <span>Mercado Pago API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Enrique-1234/MiPyMEs" target="_blank" rel="noopener noreferrer">Código en GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="card project-card">
+          <div class="project-header">
+            <h4>NexusFlow — Distribución TI y Soporte</h4>
+            <span class="tag">Mobile / Híbrido</span>
+          </div>
+          <p>
+            Aplicación móvil y ecosistema de datos híbrido para una empresa de distribución de equipo de cómputo,
+            ensamble de PCs a medida, reparación técnica e instalación de videovigilancia.
+          </p>
+          <div class="tech-pills">
+            <span>Flutter</span>
+            <span>Dart</span>
+            <span>Firebase</span>
+            <span>Oracle SQL</span>
+            <span>MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Enrique-1234/DISTRIBUIDORA-" target="_blank" rel="noopener noreferrer">Código en GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="card project-card">
+          <div class="project-header">
+            <h4>PIAC — Atención al Cliente y Portales</h4>
+            <span class="tag">Corporativo</span>
+          </div>
+          <p>
+            Plataforma Integral de Atención al Cliente desarrollada en estadía profesional en Corporativo VASA,
+            junto con el rediseño web y optimización SEO de los portales Medco, Medical Buy y Nu Care.
+          </p>
+          <div class="tech-pills">
+            <span>PHP</span>
+            <span>JavaScript</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>SQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Enrique-1234" target="_blank" rel="noopener noreferrer">Ver en GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Proyecto 4 -->
+        <article class="card project-card">
+          <div class="project-header">
+            <h4>POS Abarrotes — Punto de Venta</h4>
+            <span class="tag">Sistema de Gestión</span>
+          </div>
+          <p>
+            Sistema de punto de venta diseñado para agilizar el registro de ventas diarias,
+            control de inventario y corte de caja en comercios minoristas.
+          </p>
+          <div class="tech-pills">
+            <span>Java</span>
+            <span>SQL</span>
+            <span>Arquitectura Modular</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Enrique-1234" target="_blank" rel="noopener noreferrer">Ver en GitHub →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección Stack Tecnológico -->
+    <section id="stack" class="section">
+      <h3 class="section-title">Lenguajes, Bases de Datos y Tecnologías</h3>
+      <div class="stack-grid">
+        <div class="card">
+          <h4>Lenguajes de Programación</h4>
+          <div class="tech-pills">
+            <span>Java</span>
+            <span>JavaScript (ES6+)</span>
+            <span>Python</span>
+            <span>Dart</span>
+            <span>Kotlin</span>
+            <span>PHP</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4>Frameworks y Librerías</h4>
+          <div class="tech-pills">
+            <span>React</span>
+            <span>Next.js</span>
+            <span>Vite</span>
+            <span>Flutter</span>
+            <span>Jetpack Compose</span>
+            <span>styled-components</span>
+            <span>GSAP</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4>Bases de Datos y BaaS</h4>
+          <div class="tech-pills">
+            <span>PostgreSQL</span>
+            <span>Oracle Database</span>
+            <span>MongoDB</span>
+            <span>Supabase</span>
+            <span>Firebase</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4>Plataformas, DevOps y APIs</h4>
+          <div class="tech-pills">
+            <span>Git &amp; GitHub</span>
+            <span>Docker</span>
+            <span>Jenkins</span>
+            <span>Vercel</span>
+            <span>Jira / Trello / Notion</span>
+            <span>Mercado Pago / Stripe</span>
+            <span>OpenStreetMap</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Estudios y Certificaciones -->
+    <section id="estudios" class="section">
+      <h3 class="section-title">Formación Académica y Certificaciones</h3>
+      <div class="timeline">
+        <div class="card timeline-item">
+          <span class="date">2025 – 2026</span>
+          <h4>Ingeniería en Desarrollo y Gestión de Software</h4>
+          <p class="institution">Universidad Tecnológica Fidel Velázquez (UTFV)</p>
+          <p>10.º Cuatrimestre · Promedio general: 9.3 · Beca de Aprovechamiento Académico (100%).</p>
+        </div>
+
+        <div class="card timeline-item">
+          <span class="date">2023 – 2025</span>
+          <h4>TSU en Desarrollo de Software Multiplataforma</h4>
+          <p class="institution">Universidad Tecnológica Fidel Velázquez (UTFV)</p>
+          <p>Titulado. Estadía profesional en el departamento de Sistemas y Programación de Corporativo VASA.</p>
+        </div>
+
+        <div class="card timeline-item">
+          <span class="date">Certificaciones Complementarias</span>
+          <h4>Formación Técnica e Idiomas</h4>
+          <ul class="cert-list">
+            <li><strong>EF SET English Certificate:</strong> Nivel B1 (83/100 puntos).</li>
+            <li><strong>Cisco Networking Academy:</strong> Data Science Essentials with Python.</li>
+            <li><strong>Cisco Networking Academy:</strong> Junior Cybersecurity Analyst Career Path.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="section contact-box">
+      <h3 class="section-title">Contacto</h3>
+      <p>¿Tienes una vacante, proyecto o colaboración en mente? Escríbeme directamente:</p>
+      <div class="contact-details">
+        <p><strong>Correo:</strong> <a href="mailto:ramirezenriquefelipe@gmail.com">ramirezenriquefelipe@gmail.com</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/Enrique-1234" target="_blank" rel="noopener noreferrer">github.com/Enrique-1234</a></p>
+        <p><strong>Ubicación:</strong> Nicolás Romero, Estado de México</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Luis Enrique Ramírez Felipe — Portafolio de Evidencias</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'light') {
+      document.body.classList.add('light-mode');
+    }
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light-mode');
+      const isLight = document.body.classList.contains('light-mode');
+      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    });
+  </script>
+</body>
+</html>
